@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SD Live</title>
+  <script>
+    const ua = navigator.userAgent || navigator.vendor || window.opera;
+
+    if (/android/i.test(ua)) {
+      window.location.replace("https://play.google.com/store/apps/details?id=com.sportsdunia_app");
+    } else if (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) {
+      window.location.replace("https://apps.apple.com/in/app/sd-live-sports-scores-news/id6754451235");
+    } else {
+      window.location.replace("https://sportsdunia.com");
+    }
+  </script>
+</head>
+<body>Redirecting...</body>
+</html>
